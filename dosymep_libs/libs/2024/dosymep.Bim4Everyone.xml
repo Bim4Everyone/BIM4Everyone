@@ -6998,6 +6998,41 @@
                 ФОП_Номер основного ММ
             </summary>
         </member>
+        <member name="P:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorCode">
+            <summary>
+                ФОП_ВИС_Код аудитор
+            </summary>
+        </member>
+        <member name="P:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorProcessing">
+            <summary>
+                ФОП_ВИС_Обработка аудитор
+            </summary>
+        </member>
+        <member name="P:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorSectionalDevice">
+            <summary>
+                ФОП_ВИС_Секционный прибор
+            </summary>
+        </member>
+        <member name="P:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorLengthDevice">
+            <summary>
+                ФОП_ВИС_Прибор длина
+            </summary>
+        </member>
+        <member name="P:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorSectionCount">
+            <summary>
+                ФОП_ВИС_Количество секций
+            </summary>
+        </member>
+        <member name="P:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorLength">
+            <summary>
+                ФОП_ВИС_Длина аудитор
+            </summary>
+        </member>
+        <member name="P:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorValidation">
+            <summary>
+                ФОП_ВИС_Валидация
+            </summary>
+        </member>
         <member name="T:dosymep.Bim4Everyone.SimpleServices.BimModelPartsServiceExtensions">
             <summary>
                 Класс расширений сервиса по получению разделов BIM модели.
